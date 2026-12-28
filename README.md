@@ -1,11 +1,11 @@
 # TRACE — Telemetry Root-cause Autonomous Critique Engine
 
-[![Tests](https://img.shields.io/badge/Tests-179%2F179%20Passing-brightgreen.svg)]()
+![Tests](https://img.shields.io/badge/Tests-179%2F179%20Passing-brightgreen.svg)
 [![Benchmark](https://img.shields.io/badge/Root--Cause%20Accuracy-89.5%25%20(vs%2073.7%25%20Baseline)-blue.svg)]()
-[![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)]()
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)
 [![Frontend](https://img.shields.io/badge/Frontend-Next.js%2014%20(TypeScript%20%2B%20Tailwind)-black.svg)]()
 [![Database](https://img.shields.io/badge/Database-PostgreSQL%20%7C%20SQLite%20(Alembic)-blueviolet.svg)]()
-[![License](https://img.shields.io/badge/License-MIT-purple.svg)]()
+![License](https://img.shields.io/badge/License-not_specified-lightgrey.svg)
 
 TRACE is an autonomous incident investigation engine that ingests multi-modal observability telemetry (metrics, logs, traces, database locks, alerts, and CI/CD deployment events) and determines the true root cause of complex distributed system outages.
 
